@@ -1,0 +1,6 @@
+numpy
+sounddevice
+requests
+keyboard
+python-dotenv
+colorama
